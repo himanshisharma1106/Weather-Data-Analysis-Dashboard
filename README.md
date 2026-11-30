@@ -140,10 +140,9 @@ Meaningful Weather Insights
 
 
 
+## Dashboard Screenshots
 
 📊 Weather Data Analyst Dashboard built using Excel and Power BI to clean, analyze, and
 visualize weather data through interactive KPIs, charts, and year-wise filters.
 
-
-
-<img src="Dashboard.png" alt="Weather Data Analysis Dashboard">
+![Weather Data Analyst Dashboard](./Dashboard.png)
