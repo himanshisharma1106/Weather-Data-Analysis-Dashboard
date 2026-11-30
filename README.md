@@ -119,24 +119,6 @@ Through this project, I gained practical experience in:
 
 ---
 
-## 🔄 Data Analytics Workflow
-
-```text
-Raw Weather Dataset
-        ↓
-Data Cleaning in Excel
-        ↓
-Data Preparation
-        ↓
-Data Transformation using Power Query
-        ↓
-Power BI
-        ↓
-Dashboard Development
-        ↓
-Data Analysis & Visualization
-        ↓
-Meaningful Weather Insights
 
 
 
