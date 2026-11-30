@@ -145,4 +145,4 @@ Meaningful Weather Insights
 visualize weather data through interactive KPIs, charts, and year-wise filters.
 
 
-<img src="./Dashboard.png" alt="Weather Data Analyst Dashboard" width="100%">
+![Weather Data Analyst Dashboard](./Dashboard.png)
